@@ -37,6 +37,4 @@ Double clicking a planet (or selecting a planet and moving to the "Planet" tab) 
 
 ![Planet Settings](https://raw.githubusercontent.com/lehgogh/endless-sky-editor-wiki/master/ese-6.PNG)
 
-Clicking the image allows you to change it. The "required reputation" field defines the minimum reputation required with the system's government to land. The "bribe" field changes the amount of money required to bribe the planet to let you land (if you don't have the minimum reputation required).
-
-TODO: add info about the "security" field
+Clicking the image allows you to change it. The "required reputation" field defines the minimum reputation required with the system's government to land. The "security" field is a 0-1 value that defines the chance of being scanned (and being fined for carrying illegal goods).
