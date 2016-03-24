@@ -38,3 +38,12 @@ Double clicking a planet (or selecting a planet and moving to the "Planet" tab) 
 ![Planet Settings](https://raw.githubusercontent.com/lehgogh/endless-sky-editor-wiki/master/ese-6.PNG)
 
 Clicking the image allows you to change it. The "required reputation" field defines the minimum reputation required with the system's government to land. The "security" field is a 0-1 value that defines the chance of being scanned (and being fined for carrying illegal goods).
+
+The "Attributes" determines what types of missions can occur there.
+The "Outfitters" and "Shipyards" tabs decide what ships or outfits can be bought there.
+A list of attributes can be found here:
+A list of outfitters can be found here:
+A list of shipyards can be found here:
+
+##Images
+When making a plugin, opening the map / saving the map in the folder .../YourPlugin/data/map.txt will allow for planets or landscapes in the correct places within the .../YourPlugin/images folder to be displayed.
