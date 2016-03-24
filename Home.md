@@ -41,8 +41,11 @@ Clicking the image allows you to change it. The "required reputation" field defi
 
 The "Attributes" determines what types of missions can occur there.
 The "Outfitters" and "Shipyards" tabs decide what ships or outfits can be bought there.
+
 A list of attributes can be found here:
+
 A list of outfitters can be found here:
+
 A list of shipyards can be found here:
 
 ##Images
